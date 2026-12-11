@@ -1,6 +1,6 @@
 cask "sonar" do
-  version "0.1.7"
-  sha256 "c5e1c75de402f2bb2b9737b96a24773c6ad1ee9c235a78135d76453e551177ae"
+  version "0.1.8"
+  sha256 "31492654ee3252268b5e1e96028a7df15b040ac8553767cfd73374f35162ad87"
 
   url "https://github.com/Kathir-D/Sonar/releases/download/v#{version}/Sonar-#{version}.zip"
   name "Sonar"
