@@ -10,6 +10,7 @@ brew tap Kathir-D/tap
 | [headless-spotify](https://github.com/Kathir-D/headless-spotify) | `brew install --cask kathir-d/tap/headless-spotify` | `brew uninstall --cask kathir-d/tap/headless-spotify` | Hides Spotify from the Dock and Cmd-Tab, made to pair with Sonar |
 | [Trak](https://github.com/Kathir-D/Trak) | `brew install kathir-d/tap/trak` | `brew uninstall kathir-d/tap/trak` | A terminal UI and CLI for Spotify on macOS: now playing, album art or a visualizer, synced lyrics |
 | [Stockroom](https://github.com/Kathir-D/Stockroom) | `brew install --cask kathir-d/tap/stockroom` | `brew uninstall --cask kathir-d/tap/stockroom` | Barcode equipment checkout for a school media department |
+| [Firstcut](https://github.com/Kathir-D/Firstcut) | `brew install --cask kathir-d/tap/firstcut` | `brew uninstall --cask kathir-d/tap/firstcut` | A fast, burst-aware photo culler for the keyboard (Apple silicon) |
 
 ## Updates
 
@@ -18,6 +19,7 @@ brew update && brew outdated                                # check
 brew upgrade --cask kathir-d/tap/sonar       
 brew upgrade --cask kathir-d/tap/headless-spotify
 brew upgrade --cask kathir-d/tap/stockroom
+brew upgrade --cask kathir-d/tap/firstcut
 brew upgrade kathir-d/tap/trak               
 ```
 
@@ -33,8 +35,8 @@ before resolving it. `brew trust --tap Kathir-D/tap` is only for short names lik
 
 ## After installing
 
-- **Sonar**, **headless-spotify** and **stockroom** are all casks, so `--cask` is part of the
-  command, not an optional extra. All three are ad-hoc signed and not notarized, and all three clear
+- **Sonar**, **headless-spotify**, **stockroom** and **Firstcut** are all casks, so `--cask` is part of the
+  command, not an optional extra. All four are ad-hoc signed and not notarized, and all four clear
   the quarantine flag after Homebrew verifies the SHA-256, so macOS won't ask you to approve them.
 - **Trak** it installs one command, `trak`. Type `trak` for the TUI, `trak status` for a one-liner.
   It is a universal binary, ad-hoc signed and not notarized, and Homebrew's download is not quarantined,
@@ -64,7 +66,7 @@ before resolving it. `brew trust --tap Kathir-D/tap` is only for short names lik
 ## For maintainers
 
 Each release workflow owns one file here — `Casks/sonar.rb`, `Casks/headless-spotify.rb`,
-`Casks/stockroom.rb`, `Formula/trak.rb` — through a deploy key scoped to this repository. Change the project and
+`Casks/stockroom.rb`, `Casks/firstcut.rb`, `Formula/trak.rb` — through a deploy key scoped to this repository. Change the project and
 release; don't hand-edit these.
 
 Each of those casks is written and commented by hand, and its `version` and `sha256` are
